@@ -2,18 +2,18 @@ import React, { useState } from "react";
 import "../../../src/App.css";
 
 const signoImages = {
-  Acuario: "/src/images/acuario.png",
-  Piscis: "/src/images/piscis.png",
-  Aries: "/src/images/aries.png",
-  Tauro: "/src/images/tauro.png",
-  Géminis: "/src/images/geminis.png",
-  Cáncer: "/src/images/cancer.png",
-  Leo: "/src/images/leo.png",
-  Virgo: "/src/images/virgo.png",
-  Libra: "/src/images/libra.png",
-  Escorpio: "/src/images/escorpio.png",
-  Sagitario: "/src/images/sagitario.png",
-  Capricornio: "/src/images/capricornio.png",
+  Acuario: "https://rsc.lavanguardia.com/img/horoscopo/ico-acuario.png",
+  Piscis: "https://rsc.lavanguardia.com/img/horoscopo/ico-piscis.png",
+  Aries: "https://rsc.lavanguardia.com/img/horoscopo/ico-aries.png",
+  Tauro: "https://rsc.lavanguardia.com/img/horoscopo/ico-tauro.png",
+  Géminis: "https://rsc.lavanguardia.com/img/horoscopo/ico-geminis.png",
+  Cáncer: "https://rsc.lavanguardia.com/img/horoscopo/ico-cancer.png",
+  Leo: "https://rsc.lavanguardia.com/img/horoscopo/ico-leo.png",
+  Virgo: "https://rsc.lavanguardia.com/img/horoscopo/ico-virgo.png",
+  Libra: "https://rsc.lavanguardia.com/img/horoscopo/ico-libra.png",
+  Escorpio: "https://rsc.lavanguardia.com/img/horoscopo/ico-escorpio.png",
+  Sagitario: "https://rsc.lavanguardia.com/img/horoscopo/ico-sagitario.png",
+  Capricornio: "https://rsc.lavanguardia.com/img/horoscopo/ico-capricornio.png",
 };
 
 const Horoscopo = () => {
