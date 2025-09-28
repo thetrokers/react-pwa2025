@@ -1,42 +1,134 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
+body {
+  background-color: #0d1117; /* Fondo oscuro tipo cielo nocturno */
+  color: #c9d1d9; /* Color de texto claro */
+  font-family: 'Georgia', serif; /* Fuente con serifa para un toque clásico */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.horoscopo-container {
+  display: flex; /* Habilita Flexbox */
+  flex-direction: row; /* Coloca los elementos en fila (horizontalmente) */
+  justify-content: center; /* Centra horizontalmente los contenedores hijos */
+  align-items: center; /* Centra verticalmente los contenedores hijos */
+  gap: 3rem; /* Espacio entre los dos contenedores */
+  max-width: 1000px; /* Limita el ancho total para pantallas grandes */
+  width: 100%;
   padding: 2rem;
+  background-color: #161b22;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(183, 107, 255, 0.2), 0 0 40px rgba(183, 107, 255, 0.15);
+  transition: transform 0.3s ease-in-out;
+}
+
+.input-container,
+.result-container {
+  flex: 1; /* Permite que ambos contenedores crezcan y ocupen el mismo espacio */
+  padding: 2rem;
+  background-color: #1a2027; /* Un fondo ligeramente más claro para los sub-contenedores */
+  border-radius: 10px;
+  min-height: 400px; /* Asegura que ambos tengan una altura similar */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.horoscopo-container h2 {
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  color: #e4e6f0;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(183, 107, 255, 0.5);
+  margin-bottom: 1.5rem;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+.form-group {
+  margin-bottom: 1rem;
+  width: 100%;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #8b949e;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #b76bff;
+  box-shadow: 0 0 0 3px rgba(183, 107, 255, 0.3);
+}
+
+button {
+  width: 100%;
+  padding: 1rem;
+  background-color: #b76bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #a450ff;
+  transform: translateY(-2px);
+}
+
+.signo-image {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.agradecimiento-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.horoscopo-text {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #d1d6e0;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Diseño responsive para pantallas pequeñas */
+@media (max-width: 850px) {
+  .horoscopo-container {
+    flex-direction: column; /* Cambia a columna en pantallas pequeñas */
+    gap: 1.5rem;
   }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
 }
